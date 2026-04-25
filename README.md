@@ -1,5 +1,3 @@
-# 👋 Nervis
-
 💻 **Java Developer**
 ⚙️ **Minecraft Plugins**
 
